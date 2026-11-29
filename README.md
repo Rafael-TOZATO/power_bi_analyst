@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-power-bi-analyst.gif" alt="Banner Power BI Analyst - Rafael Tozato" width="100%">
+  <img src="./Storyboard%20animado%20de%20dashboard%20Power%20BI.gif" alt="Banner Power BI Analyst - Rafael Tozato" width="100%">
 </p>
 
 <p align="center">
