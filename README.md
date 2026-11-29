@@ -3,18 +3,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-Business%20Intelligence-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/DAX-Data%20Modeling-0284c7?style=flat-square" alt="DAX">
-  <img src="https://img.shields.io/badge/Power%20Query-ETL-0d9488?style=flat-square" alt="Power Query">
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="Licença MIT">
+  <img src="https://img.shields.io/badge/Power%20BI-Business%20Intelligence-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/DAX-Data%20Modeling-0284C7?style=for-the-badge" alt="DAX">
+  <img src="https://img.shields.io/badge/Power%20Query-ETL-0D9488?style=for-the-badge" alt="Power Query">
+  <img src="https://img.shields.io/badge/Branch%20Protection-Active-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="Branch Protection Active">
+  <img src="https://img.shields.io/badge/License-MIT-2563EB?style=for-the-badge" alt="Licença MIT">
 </p>
 
 # Repositório: power_bi_analyst
-
-> **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**  
-> [Mauá, SP](mailto:ornelas.tozato@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rafaeltozato81) | [GitHub](https://github.com/Rafael-TOZATO) | [Portfólio PWA](https://tozato-dev-hub.vercel.app) | [Medium](https://medium.com/@ornelas.tozato)
-
-![Branch Protection](https://img.shields.io/badge/branch%20protection-active-success)
 
 ## 📌 Descrição do Projeto
 
@@ -47,6 +43,13 @@ Este repositório adota controles automatizados de Governança 4.0 para assegura
 - Projeto original desenvolvido por [julianazanelatto](https://github.com/julianazanelatto/power_bi_analyst)
 - Projeto customizado e implementado por [Rafael Ornelas Tozato](https://github.com/Rafael-TOZATO)
 
+---
+
+<p align="center">
+  <b>Rafael Ornelas Tozato</b><br>
+  Engenharia Química | Garantia da Qualidade | Governança 4.0
+</p>
+
 ## 📬 CONTATOS E PERFIS
 
 💻 **PROJECTS & PORTFOLIOS**
@@ -71,3 +74,4 @@ Este repositório adota controles automatizados de Governança 4.0 para assegura
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
+  
